@@ -1,0 +1,4 @@
+interface:
+  display_name: "Indexity"
+  short_description: "Controladora e catalogo das skills instaladas"
+  default_prompt: "Use Indexity para escolher, explicar e coordenar as skills disponiveis por categoria."
